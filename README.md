@@ -5,6 +5,16 @@ An interactive web application that helps people in Bengaluru locate waste colle
 Developed as an Environmental Studies (EVS) project using HTML, CSS, and JavaScript, with **Leaflet.js** and **OpenStreetMap** for interactive mapping.
 
 **Live Demo:** [Waste Collection Tracker](https://annemveeradeekshithreddy.github.io/waste-collection-system/)
+## Screenshots
+
+### Full Application View
+![Waste Collection Tracker](screenshots/full-map.png)
+
+### Search and Filter Functionality
+![Search and Filters](screenshots/search-filter.png)
+
+### Collection Centre Details
+![Location Details](screenshots/location-details.png)
 
 **GitHub Repository:** [View Source Code](https://github.com/AnnemVeeraDeekshithReddy/waste-collection-system)
 
